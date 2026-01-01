@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Vision E-Commerce",
+  "description": "A high-end eyewear store for VR, Cycling, and Original Vision glasses, featuring role-based dashboards, AI-powered image editing, and a premium Apple-inspired interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
